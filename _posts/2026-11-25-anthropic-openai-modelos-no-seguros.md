@@ -6,7 +6,7 @@ tags: ["ia-seguridad", "modelos-frontier", "control-ia", "antropica", "openai", 
 author: Jesus Baez
 excerpt: "El 24 de noviembre de 2026, Axios publicó un reporte construido con más de 24 fuentes internas que revelaba algo que nadie esperaba: empleados de Anthropic y OpenAI ya no consideran seguro publicar modelos internos no liberados. No se trata de un anuncio técnico ni de una paus..."
 header:
-  teaser: "assets/images/2026-11-25-anthropic-openai-modelos-no-seguros.png"
+  teaser: "assets/images/2026-11-25-anthropic-openai-modelos-no-seguros-2.png"
 ---
 
 El 24 de noviembre de 2026, [Axios publicó un reporte](https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks) construido con más de 24 fuentes internas que revelaba algo que nadie esperaba: empleados de Anthropic y OpenAI ya no consideran seguro publicar modelos internos no liberados. No se trata de un anuncio técnico ni de una pausa planificada. Se trata de las propias empresas generadoras de inteligencia artificial planteando en público la posibilidad de dejar de entrenar o de contener lo que ellas mismas están creando.
