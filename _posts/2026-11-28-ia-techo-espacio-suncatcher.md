@@ -59,20 +59,6 @@ La ironía del bucle es total: intentar salir del planeta para resolver el probl
 
 Los escépticos lo saben: latencia, coste de transmisión de energía y pérdida de señal hacen del Suncatcher una distracción cara, no una solución. La verdadera escasez de la IA no es técnica, es estructural.
 
-El diagrama que sigue esquematiza ese movimiento de ida y vuelta:
-
-```mermaid
-flowchart TD
-    A[Muro energetico] -->|huir al espacio| B[Project Suncatcher]
-    B --> C[Muro de coste: lanzamientos]
-    C --> D[Mismo techo]
-    D -->|confirma la jaula| A
-```
-
-*Figura 1: El bucle irónico en el que la huida espacial termina chocando contra el mismo techo estructural.*
-
-El diagrama sintetiza la tesis: escapar del muro energético exige cruzar el muro de coste, y ambos devuelven al mismo techo de partida. La lógica del bucle no se rompe con cohetes.
-
-La advertencia que deja este recorrido es que la IA está acorralada por sus propios cimientos hasta en la órbita. Los tres muros no se resuelven con ingeniería, se gestionan con realidad. Y eso frena la burbuja mucho más de lo que el optimismo de Wall Street admite.
+La advertencia que deja este recorrido es que la IA está acorralada por sus propios cimientos hasta en la órbita. Los tres muros no se resuelven con ingeniería, se gestionan con realidad. Y eso frena la burbuja mucho más de lo que el optimismo de Wall Street admite, lo cual desde mí punto de vista es positivo.
 
 La pregunta que queda es simple y dura: cuando el cuerpo monstruoso ya no encuentra pared en la Tierra, tendrá que aprender a habitar su jaula, o el mercado seguirá creyendo que el cielo no tiene techo.
