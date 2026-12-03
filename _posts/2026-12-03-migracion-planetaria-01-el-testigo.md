@@ -63,4 +63,4 @@ Este ensayo abre una serie de cuatro partes. En el próximo capítulo veremos la
 
 La pregunta que dejo abierta es profunda. Si la supervivencia de la humanidad depende de salir de un único planeta, ¿conviene entregar esa salida a un monopolio privado? O dicho con más crudeza: ¿una infraestructura diseñada para salvar a todos puede seguir construida por y para unos pocos? La respuesta definirá si la migración planetaria llega a ser un proyecto de especie, o solo el largo vuelo de dos empresarios.
 
-Este hilo conecta con otros análisis del blog: [El algoritmo tiene sed](https://sinapsis.blog/el-algoritmo-tiene-sed) y [La IA choca contra su techo](https://sinapsis.blog/la-ia-choca-contra-su-techo).
+Entradas del blog relacionadas: [El algoritmo tiene sed](https://sinapsis.blog/el-algoritmo-tiene-sed) y [La IA choca contra su techo](https://sinapsis.blog/la-ia-choca-contra-su-techo).
