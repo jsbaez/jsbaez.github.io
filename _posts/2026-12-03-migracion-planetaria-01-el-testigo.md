@@ -1,4 +1,4 @@
----
+9---
 layout: post
 title: "La migración planetaria — El testigo"
 date: 2026-12-03
@@ -66,26 +66,6 @@ La regulación pública actúa como habilitadora de esos monopolios. La aprobaci
 El resultado es una infraestructura orbital que crece sin que nadie decida si la humanidad debe migrar de verdad. Esta lógica ya la observamos en la Tierra. Como escribí en [El algoritmo tiene sed](https://sinapsis.jbaez.net/2026/01/20/geopolitica-del-algoritmo.html), la tecnología se inserta en conflictos geopolíticos reales.
 
 Y como analicé en [La IA choca contra su techo](https://sinapsis.jbaez.net/2026/11/28/ia-techo-espacio-suncatcher.html), Google busca alternativas espaciales ante límites terrestres. La infraestructura digital y espacial comparten lógica de poder y dependencia.
-
-El siguiente esquema resume la arquitectura que estamos construyendo:
-
-```mermaid
-flowchart TD
-    A[Hawking: supervivencia de la especie] --> B[Marco científico: especie multiplanetaria]
-    B --> C[Apropiación privada: Musk y Bezos]
-    C --> D{Primer eslabón: infraestructura}
-    D --> E[Satélites y constelaciones]
-    D --> F[Robots Optimus antes que humanos]
-    D --> G[Bases lunares por contrato]
-    E --> H[Monopolio privado del acceso orbital]
-    F --> H
-    G --> H
-    H --> I[¿Migración real? Aún no]
-```
-
-*Figura 1: De la idea de supervivencia al monopolio privado del acceso orbital.*
-
-El diagrama muestra que ninguna flecha conduce directamente a personas migrando. Todas pasan por la infraestructura privatizada, que es justo lo que separa la promesa de la realidad.
 
 ## El principio de todo
 
