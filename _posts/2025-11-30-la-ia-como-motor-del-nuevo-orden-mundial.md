@@ -6,7 +6,7 @@ tags: [Geopolítica, IA, Economía, Historia]
 author: Jesús Báez
 excerpt: "No son misiles, son chips. El nuevo orden mundial se está escribiendo en silicio y algoritmos, y estamos en el ojo del huracán."
 header:
-  teaser: "assets/images/ia-orden-mundial.png"
+  teaser: "assets/images/ia-orden-mundial.webp"
 ---
 
 Nos hemos acostumbrado a leer las noticias internacionales como si fueran capítulos inconexos de una serie de Netflix. Un día Donald Trump lanza una amenaza arancelaria, al otro Pekín restringe la exportación de un mineral del que nunca habías oído hablar. Pero si damos un paso atrás, el ruido desaparece y emerge un patrón clarísimo: estamos viviendo el parto de un nuevo orden mundial. Y no, no es una exageración periodística.

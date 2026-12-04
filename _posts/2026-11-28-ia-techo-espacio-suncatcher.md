@@ -6,7 +6,7 @@ tags: ["IA", "Energ\u00eda", "Geopol\u00edtica", "SpaceX", "Google", "Infraestru
 author: Jesus Baez
 excerpt: "En mi artículo anterior, El algoritmo tiene sed, argumentaba que la Inteligencia Artificial no es un ente inmaterial: necesita una energía base colosal, chips fabricados con dificultad y minerales que reorganizan la geopolítica mundial. Ese cuerpo monstruoso ya estaba estirand..."
 header:
-  teaser: "assets/images/2026-11-28-ia-techo-espacio-suncatcher.png"
+  teaser: "assets/images/2026-11-28-ia-techo-espacio-suncatcher.webp"
 ---
 
 En mi artículo anterior, *El algoritmo tiene sed*, argumentaba que la Inteligencia Artificial no es un ente inmaterial: necesita una energía base colosal, chips fabricados con dificultad y minerales que reorganizan la geopolítica mundial. Ese cuerpo monstruoso ya estaba estirando el mapa global hasta Venezuela o Groenlandia. En octubre de 2026, Google lanzó un chip de IA al espacio. No lo hizo por espíritu explorador, sino porque ese mismo cuerpo se tocó el techo en la Tierra.

@@ -6,7 +6,7 @@ tags: ["ia-economia", "politica-economica", "agi", "redistribucion", "deepmind",
 author: Jesus Baez
 excerpt: "El 16 de septiembre de 2026, Google DeepMind publicó un documento que aborda una pregunta que la mayoría de la industria evita deliberadamente: si la inteligencia artificial altera profundamente el mercado laboral en gran escala, qué política económica debería adoptar el Estado. El trabajo..."
 header:
-  teaser: "assets/images/2026-11-26-deepmind-economic-policy-agi-2.png"
+  teaser: "assets/images/2026-11-26-deepmind-economic-policy-agi-2.webp"
 ---
 
 El 16 de septiembre de 2026, Google DeepMind publicó un documento que aborda una pregunta que la mayoría de la industria evita deliberadamente: si la inteligencia artificial altera profundamente el mercado laboral en gran escala, qué política económica debería adoptar el Estado. El trabajo, firmado por Julián Jacobs y Alex Imas, no se limita a pronosticar el desastre ni a denunciarlo; propone un paquete escalonado centrado en un impuesto negativo sobre la renta. Mi tesis desde la primera línea es clara: conviene leer este paper no como la receta de un futuro deseable, sino como el capítulo dos de una trilogía. Conecta con la discusión sobre modelos que corren más de lo que controlamos y con el planteamiento del desempleo estructural; sin embargo, sus datos enriquecen y matizan, no confirman, la respuesta que yo abogaba entonces.

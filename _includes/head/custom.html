@@ -72,16 +72,311 @@
     position: relative;
     height: 0;
     padding-bottom: 45%; 
-    background-size: cover;
-    background-position: center;
+    overflow: hidden;
     background-color: #f0f0f0;
+  }
+
+  .card-image-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    z-index: 0;
   }
   
   .card-image::after {
     content: '';
     position: absolute;
     top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 1;
     background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.7) 100%);
+  }
+
+  /* --- HERO CAROUSEL HOME (6 ULTIMOS ARTICULOS) --- */
+  .hero-carousel {
+    margin: 0.75rem 0 2rem 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #0f172a;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+  }
+
+  .hero-carousel__viewport {
+    position: relative;
+    width: 100%;
+    height: 330px;
+    overflow: hidden;
+  }
+
+  @media (min-width: 768px) {
+    .hero-carousel__viewport {
+      height: 430px;
+    }
+  }
+
+  .hero-carousel__track {
+    display: flex;
+    height: 100%;
+    transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+  }
+
+  .hero-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-slide__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .hero-slide__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(15, 23, 42, 0.18) 0%,
+      rgba(15, 23, 42, 0.45) 45%,
+      rgba(15, 23, 42, 0.90) 100%
+    );
+    z-index: 1;
+  }
+
+  .hero-slide__content {
+    position: absolute;
+    left: 1.25rem;
+    right: 1.25rem;
+    bottom: 2.4rem;
+    max-width: 780px;
+    z-index: 2;
+    color: #ffffff;
+  }
+
+  @media (min-width: 768px) {
+    .hero-slide__content {
+      left: 3.25rem;
+      right: 3.25rem;
+      bottom: 2.75rem;
+    }
+  }
+
+  .hero-slide__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 0.55rem;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .hero-slide__tag {
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 999px;
+    padding: 0.1rem 0.55rem;
+    font-size: 0.74rem;
+  }
+
+  .hero-slide__title {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.35rem;
+    line-height: 1.22;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  }
+
+  @media (min-width: 768px) {
+    .hero-slide__title {
+      font-size: 1.9rem;
+    }
+  }
+
+  .hero-slide__title a,
+  .hero-slide__title a:visited,
+  .hero-slide__title a:hover {
+    color: #ffffff !important;
+    text-decoration: none;
+  }
+
+  .hero-slide__excerpt {
+    margin: 0 0 0.85rem 0;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, 0.9);
+    display: none;
+  }
+
+  @media (min-width: 640px) {
+    .hero-slide__excerpt {
+      display: block;
+    }
+  }
+
+  .hero-slide__cta,
+  .hero-slide__cta:visited {
+    display: inline-block;
+    padding: 0.42rem 0.95rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #ffffff !important;
+    background: rgba(15, 23, 42, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .hero-slide__cta:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: #ffffff;
+  }
+
+  .hero-carousel__btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(15, 23, 42, 0.55);
+    color: #ffffff;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease;
+  }
+
+  .hero-carousel__btn:hover {
+    background: rgba(15, 23, 42, 0.85);
+  }
+
+  .hero-carousel__btn--prev { left: 0.75rem; }
+  .hero-carousel__btn--next { right: 0.75rem; }
+
+  .hero-carousel__dots {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0.8rem;
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    gap: 0.45rem;
+  }
+
+  .hero-carousel__dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border-radius: 999px;
+    border: 0;
+    background: rgba(255, 255, 255, 0.42);
+    cursor: pointer;
+    transition: width 0.2s ease, background-color 0.2s ease;
+  }
+
+  .hero-carousel__dot.is-active {
+    width: 24px;
+    background: #ffffff;
+  }
+
+  /* --- BANNER DE CONSENTIMIENTO DE COOKIES UE --- */
+  .sinapsis-cookie-banner {
+    position: fixed;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem;
+    background: #ffffff;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18);
+    z-index: 9999;
+    font-size: 0.88rem;
+    line-height: 1.45;
+  }
+
+  .sinapsis-cookie-banner[hidden] {
+    display: none !important;
+  }
+
+  .sinapsis-cookie-banner__title {
+    margin: 0 0 0.35rem 0;
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  .sinapsis-cookie-banner__text {
+    margin: 0 0 0.85rem 0;
+    color: #334155;
+  }
+
+  .sinapsis-cookie-banner__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .sinapsis-cookie-banner__buttons {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+
+  .sinapsis-cookie-btn {
+    padding: 0.45rem 0.95rem;
+    border-radius: 6px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid #0f172a;
+    background: #ffffff;
+    color: #0f172a;
+  }
+
+  .sinapsis-cookie-btn--accept {
+    background: #0f172a;
+    color: #ffffff;
+  }
+
+  .sinapsis-footer-privacy {
+    margin-top: 0.65rem;
+    font-size: 0.78rem;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .sinapsis-footer-privacy__btn {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    text-decoration: underline;
+    cursor: pointer;
   }
 
   .card-title {
@@ -187,6 +482,87 @@
     }
     await mermaid.run({
       querySelector: '.mermaid'
+    });
+  });
+</script>
+
+<!-- Hero Carousel Support -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const carousels = document.querySelectorAll('[data-carousel]');
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    carousels.forEach((root) => {
+      const track = root.querySelector('[data-carousel-track]');
+      if (!track) return;
+      const slides = Array.from(track.children);
+      const dots = Array.from(root.querySelectorAll('[data-carousel-dot]'));
+      const prevBtn = root.querySelector('[data-carousel-prev]');
+      const nextBtn = root.querySelector('[data-carousel-next]');
+      const total = slides.length;
+      if (total <= 1) return;
+
+      let current = 0;
+      let timerId = null;
+      let touchStartX = null;
+
+      const goTo = (index) => {
+        current = ((index % total) + total) % total;
+        track.style.transform = 'translateX(-' + (current * 100) + '%)';
+        slides.forEach((slide, idx) => {
+          const active = idx === current;
+          slide.classList.toggle('is-active', active);
+          slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+        });
+        dots.forEach((dot, idx) => {
+          const active = idx === current;
+          dot.classList.toggle('is-active', active);
+          dot.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+      };
+
+      const stopAuto = () => {
+        if (timerId !== null) {
+          window.clearInterval(timerId);
+          timerId = null;
+        }
+      };
+
+      const startAuto = () => {
+        if (reducedMotion) return;
+        stopAuto();
+        timerId = window.setInterval(() => goTo(current + 1), 6000);
+      };
+
+      if (prevBtn) prevBtn.addEventListener('click', () => { goTo(current - 1); startAuto(); });
+      if (nextBtn) nextBtn.addEventListener('click', () => { goTo(current + 1); startAuto(); });
+      dots.forEach((dot, idx) => {
+        dot.addEventListener('click', () => { goTo(idx); startAuto(); });
+      });
+
+      root.addEventListener('mouseenter', stopAuto);
+      root.addEventListener('mouseleave', startAuto);
+      root.addEventListener('focusin', stopAuto);
+      root.addEventListener('focusout', startAuto);
+      root.addEventListener('keydown', (ev) => {
+        if (ev.key === 'ArrowLeft') { goTo(current - 1); startAuto(); }
+        if (ev.key === 'ArrowRight') { goTo(current + 1); startAuto(); }
+      });
+
+      root.addEventListener('touchstart', (ev) => {
+        if (ev.touches && ev.touches.length === 1) touchStartX = ev.touches[0].clientX;
+      }, { passive: true });
+      root.addEventListener('touchend', (ev) => {
+        if (touchStartX === null || !ev.changedTouches || ev.changedTouches.length === 0) return;
+        const delta = ev.changedTouches[0].clientX - touchStartX;
+        touchStartX = null;
+        if (Math.abs(delta) > 40) {
+          goTo(delta > 0 ? current - 1 : current + 1);
+          startAuto();
+        }
+      }, { passive: true });
+
+      startAuto();
     });
   });
 </script>

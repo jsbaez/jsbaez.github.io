@@ -6,7 +6,12 @@ url: ""
 baseurl: "" 
 locale: "es-ES"
 favicon: "/assets/images/favicon.ico"
-logo: "/assets/images/logo.png"
+logo: "/assets/images/logo.webp"
+
+# --- ANALITICA Y CONSENTIMIENTO UE ---
+# Formato: G-XXXXXXXXXX o GTM-XXXXXXXX (dejar vacio para mantener desactivado)
+google_analytics_id: "GTM-N3ZFPP5L"
+cookie_consent_enabled: true
 
 # --- TEMA VISUAL ---
 remote_theme: mmistakes/minimal-mistakes
