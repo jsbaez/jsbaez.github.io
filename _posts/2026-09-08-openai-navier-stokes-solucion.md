@@ -6,7 +6,7 @@ tags: ["Navier-Stokes", "OpenAI", "IA", "F\u00edsica Matem\u00e1tica", "Ingenier
 author: Jesus Baez
 excerpt: "Durante casi noventa años, las ecuaciones de Navier-Stokes permanecieron como una de las barreras más resistentes de las matemáticas puras. Estas ecuaciones describen el movimiento de los fluidos, desde la corriente de un río hasta la turbulencia del aire que rodea un avión, y..."
 header:
-  teaser: "assets/images/2026-09-08-openai-navier-stokes-solucion.png"
+  teaser: "assets/images/2026-09-08-openai-navier-stokes-solucion.webp"
 ---
 
 Durante casi noventa años, las ecuaciones de Navier-Stokes permanecieron como una de las barreras más resistentes de las matemáticas puras. Estas ecuaciones describen el movimiento de los fluidos, desde la corriente de un río hasta la turbulencia del aire que rodea un avión, y encierran una pregunta inquietante: ¿pueden dejar de tener sentido en un tiempo finito? El llamado "Problema del Milenio" exigía demostrar si esas ecuaciones siempre generan soluciones suaves o si, por el contrario, pueden desarrollar una singularidad donde la velocidad se vuelve infinita. La resolución presentada por OpenAI marca un punto de inflexión en el que la inteligencia artificial deja de ser una herramienta de procesamiento de datos para convertirse en un motor de descubrimiento de leyes fundamentales, y esa transición redefine el futuro de la ingeniería de infraestructura.

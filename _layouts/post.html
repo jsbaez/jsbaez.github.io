@@ -42,7 +42,7 @@ layout: default
       <section class="page__content" itemprop="text">
         {% if page.header.teaser %}
           <figure class="page__feature-image">
-            <img src="{{ page.header.teaser | relative_url }}" alt="Imagen destacada del post">
+            <img src="{{ page.header.teaser | relative_url }}" alt="{{ page.title | escape }}" loading="eager" fetchpriority="high" decoding="async">
           </figure>
         {% endif %}
         {% if page.toc %}

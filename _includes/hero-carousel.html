@@ -1,0 +1,61 @@
+{% assign featured_posts = site.posts | slice: 0, 6 %}
+{% if featured_posts.size > 0 %}
+<section class="hero-carousel" role="region" aria-roledescription="carousel" aria-label="Últimos artículos destacados" data-carousel>
+  <div class="hero-carousel__viewport">
+    <div class="hero-carousel__track" data-carousel-track>
+      {% for post in featured_posts %}
+      <article class="hero-slide{% if forloop.first %} is-active{% endif %}" aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}">
+        {% if post.header.teaser %}
+          <img
+            class="hero-slide__img"
+            src="{{ post.header.teaser | relative_url }}"
+            alt="{{ post.title | escape }}"
+            loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"
+            {% if forloop.first %}fetchpriority="high"{% endif %}
+            decoding="async"
+          >
+        {% endif %}
+        <div class="hero-slide__overlay"></div>
+        <div class="hero-slide__content">
+          <div class="hero-slide__meta">
+            <span class="hero-slide__date">{{ post.date | date: "%-d %b, %Y" }}</span>
+            {% for tag in post.tags limit:2 %}
+              <span class="hero-slide__tag">#{{ tag }}</span>
+            {% endfor %}
+          </div>
+          <h2 class="hero-slide__title">
+            <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          </h2>
+          {% if post.excerpt %}
+            <p class="hero-slide__excerpt">{{ post.excerpt | strip_html | truncatewords: 24 }}</p>
+          {% endif %}
+          <a class="hero-slide__cta" href="{{ post.url | relative_url }}">Leer artículo &rarr;</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    {% if featured_posts.size > 1 %}
+    <button type="button" class="hero-carousel__btn hero-carousel__btn--prev" aria-label="Artículo anterior" data-carousel-prev>
+      &#8249;
+    </button>
+    <button type="button" class="hero-carousel__btn hero-carousel__btn--next" aria-label="Artículo siguiente" data-carousel-next>
+      &#8250;
+    </button>
+
+    <div class="hero-carousel__dots" role="tablist" aria-label="Seleccionar artículo">
+      {% for post in featured_posts %}
+      <button
+        type="button"
+        class="hero-carousel__dot{% if forloop.first %} is-active{% endif %}"
+        role="tab"
+        aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+        aria-label="Ir al artículo {{ forloop.index }}: {{ post.title | escape }}"
+        data-carousel-dot="{{ forloop.index0 }}"
+      ></button>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endif %}

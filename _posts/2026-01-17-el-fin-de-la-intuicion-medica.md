@@ -7,7 +7,7 @@ tags: [Inteligencia Artificial, Salud, Sociedad, Microsoft, Ética]
 author: Jesús Báez
 excerpt: "MAI-DxO no solo diagnostica mejor que los humanos; está reescribiendo el contrato social entre médico y paciente."
 header:
-  teaser: "assets/images/2026-01-17-el-fin-de-la-intuicion-medica.png"
+  teaser: "assets/images/2026-01-17-el-fin-de-la-intuicion-medica.webp"
 ---
 
   

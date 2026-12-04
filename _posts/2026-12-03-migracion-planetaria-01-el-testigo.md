@@ -6,7 +6,7 @@ tags: ["Migraci\u00f3n Planetaria", "SpaceX", "Blue Origin", "Elon Musk", "Jeff 
 author: Jesus Baez
 excerpt: "Hace menos de un siglo, vivir fuera de la Tierra era ciencia ficción. Hoy es el programa oficial de empresas como SpaceX, que apunta a Marte, y Blue Origin, la compañía de Amazon que lleva la idea de colonias humanas al espacio."
 header:
-  teaser: "assets/images/2026-12-03-migracion-planetaria-01-el-testigo.png"
+  teaser: "assets/images/2026-12-03-migracion-planetaria-01-el-testigo.webp"
 ---
 
 Hace menos de un siglo, vivir fuera de la Tierra era ciencia ficción. Hoy es el programa oficial de empresas como SpaceX, que apunta a Marte, y Blue Origin, la compañía de Amazon que lleva la idea de colonias humanas al espacio.

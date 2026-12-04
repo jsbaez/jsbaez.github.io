@@ -2,7 +2,10 @@
 <article class="custom-card">
   <div class="card-image-link">
     <a href="{{ include.post.url | relative_url }}">
-      <div class="card-image" {% if include.post.header.teaser %}style="background-image: url('{{ include.post.header.teaser | relative_url }}');"{% endif %}>
+      <div class="card-image">
+        {% if include.post.header.teaser %}
+          <img class="card-image-img" src="{{ include.post.header.teaser | relative_url }}" alt="{{ include.post.title | escape }}" loading="lazy" decoding="async">
+        {% endif %}
         <h2 class="card-title">{{ include.post.title }}</h2>
       </div>
     </a>

@@ -2,10 +2,9 @@
 layout: home-custom
 title: " "
 author_profile: false
-header:
-  overlay_image: /assets/images/banner-home.png
-  overlay_filter: 0.2
 ---
+
+{% include hero-carousel.html %}
 
 <div class="post-grid">
   {% for post in paginator.posts %}

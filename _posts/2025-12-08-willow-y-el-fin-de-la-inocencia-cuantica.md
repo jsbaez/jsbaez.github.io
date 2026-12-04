@@ -6,7 +6,7 @@ tags: [Computación Cuántica, IA, Futuro]
 author: Jesús Báez
 excerpt: "Ya no es ciencia ficción. La convergencia entre el chip Willow y el algoritmo Quantum Echoes marca el inicio real de la era cuántica y la aceleración de la IA."
 header:
-  teaser: "assets/images/grafico-exponencial-ia.png"
+  teaser: "assets/images/grafico-exponencial-ia.webp"
 ---
 
 Hace apenas unas semanas, cuando Google anunció oficialmente que su algoritmo ["Quantum Echoes"](https://blog.google/intl/es-es/noticias-compania/nuestro-algoritmo-quantum-echoes-es-un-gran-paso-hacia-las-aplicaciones-reales-de-la-computacion-cuantica/) había alcanzado una ventaja cuántica verificable.

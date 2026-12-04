@@ -1,0 +1,141 @@
+{% assign ga_id = site.google_analytics_id | default: "" | strip %}
+{% if site.cookie_consent_enabled != false %}
+<div id="sinapsis-cookie-banner" class="sinapsis-cookie-banner" role="dialog" aria-live="polite" aria-label="Preferencias de cookies y privacidad" hidden>
+  <p class="sinapsis-cookie-banner__title">Privacidad y cookies en {{ site.title | default: "Sinapsis" }}</p>
+  <p class="sinapsis-cookie-banner__text">
+    Este sitio utiliza almacenamiento técnico indispensable para recordar tu preferencia y, solo si lo aceptas, cookies analíticas de Google Analytics 4 para medir la lectura del blog de forma agregada. Ninguna cookie analítica se carga antes de tu consentimiento.
+  </p>
+  <div class="sinapsis-cookie-banner__actions">
+    <a href="{{ '/privacidad/' | relative_url }}">Política de privacidad y cookies</a>
+    <div class="sinapsis-cookie-banner__buttons">
+      <button type="button" id="sinapsis-cookie-reject" class="sinapsis-cookie-btn">Rechazar</button>
+      <button type="button" id="sinapsis-cookie-accept" class="sinapsis-cookie-btn sinapsis-cookie-btn--accept">Aceptar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var STORAGE_KEY = 'sinapsis_cookie_consent';
+    var TTL_MS = 180 * 24 * 60 * 60 * 1000;
+    var GA_ID = {{ ga_id | jsonify }};
+    var VALID_GA = /^(G|GT)-[A-Z0-9]+$/i;
+    var VALID_GTM = /^GTM-[A-Z0-9]+$/i;
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    window.gtag = window.gtag || gtag;
+
+    // Google Consent Mode v2: denegado por defecto antes de cualquier carga
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+
+    function clearGaCookies() {
+      var names = document.cookie.split(';').map(function (c) { return c.split('=')[0].trim(); });
+      var host = location.hostname;
+      var parts = host.split('.');
+      var domains = ['', host];
+      if (parts.length >= 2) domains.push('.' + parts.slice(-2).join('.'));
+      names.forEach(function (name) {
+        if (name === '_ga' || name.indexOf('_ga_') === 0 || name === '_gid') {
+          domains.forEach(function (dom) {
+            var domAttr = dom ? '; domain=' + dom : '';
+            document.cookie = name + '=; Max-Age=0; path=/' + domAttr;
+          });
+        }
+      });
+    }
+
+    function loadGA4() {
+      var isGtm = VALID_GTM.test(GA_ID);
+      var isGa = VALID_GA.test(GA_ID);
+      if (!GA_ID || (!isGtm && !isGa)) return;
+      if (document.getElementById('sinapsis-ga4-script')) return;
+
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+
+      var s = document.createElement('script');
+      s.id = 'sinapsis-ga4-script';
+      s.async = true;
+
+      if (isGtm) {
+        gtag('js', new Date());
+        window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(GA_ID);
+        document.head.appendChild(s);
+      } else {
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+        document.head.appendChild(s);
+
+        gtag('js', new Date());
+        gtag('config', GA_ID, { anonymize_ip: true });
+      }
+    }
+
+    function readConsent() {
+      try {
+        var raw = window.localStorage.getItem(STORAGE_KEY);
+        if (!raw) return null;
+        var parsed = JSON.parse(raw);
+        if (!parsed || !parsed.ts || (Date.now() - parsed.ts) > TTL_MS) {
+          window.localStorage.removeItem(STORAGE_KEY);
+          return null;
+        }
+        return parsed.choice;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function saveConsent(choice) {
+      try {
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          choice: choice,
+          ts: Date.now()
+        }));
+      } catch (e) {}
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var banner = document.getElementById('sinapsis-cookie-banner');
+      var acceptBtn = document.getElementById('sinapsis-cookie-accept');
+      var rejectBtn = document.getElementById('sinapsis-cookie-reject');
+
+      window.openSinapsisCookiePreferences = function () {
+        if (banner) banner.hidden = false;
+      };
+
+      var existing = readConsent();
+      if (existing === 'accepted') {
+        loadGA4();
+      } else if (existing === 'rejected') {
+        clearGaCookies();
+      } else if (banner) {
+        banner.hidden = false;
+      }
+
+      if (acceptBtn) {
+        acceptBtn.addEventListener('click', function () {
+          saveConsent('accepted');
+          if (banner) banner.hidden = true;
+          loadGA4();
+        });
+      }
+
+      if (rejectBtn) {
+        rejectBtn.addEventListener('click', function () {
+          saveConsent('rejected');
+          gtag('consent', 'update', { analytics_storage: 'denied' });
+          clearGaCookies();
+          if (banner) banner.hidden = true;
+        });
+      }
+    });
+  })();
+</script>
+{% endif %}
