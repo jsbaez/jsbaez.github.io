@@ -37,6 +37,13 @@ Aquí reside la ironía fundamental: este proyecto, motivado por la supervivenci
 
 Pero ese horizonte científico se ha convertido en la justificación ideológica de negocios concretos. La distinción importa. No estamos migrando personas. Estamos subiendo infraestructura.
 
+<div style="border:1px solid #d0d7e2; border-left:5px solid #2c7fb8; background:#f4f8fc; border-radius:6px; padding:14px 16px; margin:20px 0;">
+  <div style="font-size:12px; letter-spacing:1px; font-weight:700; color:#2c7fb8; text-transform:uppercase; margin-bottom:6px;">📅 Actualización · 24 dic 2026</div>
+  <p style="margin:0; font-size:15px; line-height:1.5;">Este capítulo se ha actualizado para añadir el tercer episodio de la serie:
+    <a href="/2026/12/24/migracion-planetaria-03-blue-origin-colonias.html" style="color:#1a5fb4; font-weight:600;"><strong>Blue Origin y las colonias orbitales</strong></a>.
+    Allí Bezos desarrolla su visión contraria a la de Musk: no pisar ningún planeta, sino construir ciudades giratorias en el propio espacio libre.</p>
+</div>
+
 Los satélites son el ascensor que nos lleva hasta ahí, no la casa misma: la migración real —humanos viviendo fuera de la Tierra— sigue sin ocurrir. En 2025, según [NPR](https://www.npr.org/2026/10/15/nx-s1-6002922/inside-the-race-between-elon-musk-and-jeff-bezos-for-control-of-outer-space), SpaceX sola lanzó el 80% de todo lo que entró en órbita, lo que concentra en un individuo la capacidad de salir del planeta.
 
 ## Robots antes que humanos
@@ -50,6 +57,8 @@ Jim Cantrell, del equipo fundador de SpaceX, lo explica sin adornos, según [NY 
 Los robots serían los primeros residentes, no las personas. Musk lleva la idea más lejos. Según [Times of India](https://timesofindia.indiatimes.com/science/elon-musk-makes-bold-new-claim-optimuscapable-of-building-civilisation-by-itself-a-von-neumann-machine-for-space-expansion/articleshow/127929322.cms), lo describió como *"la primera máquina de Von Neumann, capaz de construir una civilización por sí sola en cualquier planeta viable"*.
 
 Es una paráfrasis atribuida del inglés: robots que extraen materiales, construyen, se reparan y se multiplican sin supervisión humana directa. La lógica es fría y limpia: un humano necesita comida, agua y oxígeno; un robot, solo electricidad.
+
+En [SpaceX y Marte](/2026/12/12/migracion-planetaria-02-spacex-marte.html) profundizo en la técnica y la logística de este plan: reabastecimiento orbital, refinerías químicas en la superficie marciana y la duda sobre si SpaceX llegará viva a ese horizonte.
 
 No es una garantía. Ingenieros como Robert Zubrin y exdirectores de programas de NASA dudan de que un humanoide sea la herramienta correcta frente a rovers o helicópteros, sobre todo cuando muchos vídeos de Optimus muestran entornos demasiado pulidos.
 
@@ -73,4 +82,4 @@ Reafirmamos la tesis a la luz de lo argumentado: lo que estamos viendo no es una
 
 La pregunta que dejamos abierta es inquietante: si la salida de la Tierra depende de una sola empresa, ¿quién decide adónde va la humanidad?
 
-En el próximo capítulo veremos la técnica de Musk: Marte, Starship y la logística de un millón de personas. La salida se construye, pero aún nadie ha preguntado para quién.
+En el próximo capítulo vemos la técnica de Musk: Marte, Starship y la logística de un millón de personas — ya publicado en [SpaceX y Marte](/2026/12/12/migracion-planetaria-02-spacex-marte.html). La salida se construye, pero aún nadie ha preguntado para quién.
